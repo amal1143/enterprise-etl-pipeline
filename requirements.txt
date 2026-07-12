@@ -1,0 +1,10 @@
+pandas
+polars
+requests
+tenacity
+pydantic
+python-dotenv
+SQLAlchemy
+psycopg2-binary
+boto3
+pytest

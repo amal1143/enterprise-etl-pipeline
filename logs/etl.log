@@ -1,0 +1,245 @@
+2026-07-11 09:59:24,816 | INFO | ETL Pipeline Started Successfully
+2026-07-11 10:10:36,094 | ERROR | GET Failed: https://api.stripe.com/v1/customers
+2026-07-11 10:10:36,094 | ERROR | 401 Client Error: Unauthorized for url: https://api.stripe.com/v1/customers?limit=10
+2026-07-11 10:10:38,822 | ERROR | GET Failed: https://api.stripe.com/v1/customers
+2026-07-11 10:10:38,822 | ERROR | 401 Client Error: Unauthorized for url: https://api.stripe.com/v1/customers?limit=10
+2026-07-11 10:10:41,455 | ERROR | GET Failed: https://api.stripe.com/v1/customers
+2026-07-11 10:10:41,455 | ERROR | 401 Client Error: Unauthorized for url: https://api.stripe.com/v1/customers?limit=10
+2026-07-11 10:12:58,852 | ERROR | GET Failed: https://api.stripe.com/v1/customers
+2026-07-11 10:12:58,867 | ERROR | 401 Client Error: Unauthorized for url: https://api.stripe.com/v1/customers?limit=10
+2026-07-11 10:13:01,442 | ERROR | GET Failed: https://api.stripe.com/v1/customers
+2026-07-11 10:13:01,443 | ERROR | 401 Client Error: Unauthorized for url: https://api.stripe.com/v1/customers?limit=10
+2026-07-11 10:13:04,300 | ERROR | GET Failed: https://api.stripe.com/v1/customers
+2026-07-11 10:13:04,301 | ERROR | 401 Client Error: Unauthorized for url: https://api.stripe.com/v1/customers?limit=10
+2026-07-11 10:15:58,269 | INFO | GET Success: https://jsonplaceholder.typicode.com/users
+2026-07-11 10:18:39,359 | INFO | GET Success: https://jsonplaceholder.typicode.com/users
+2026-07-11 21:09:16,296 | INFO | GET Success: https://jsonplaceholder.typicode.com/users
+2026-07-11 21:09:16,360 | INFO | BEGIN (implicit)
+2026-07-11 21:09:16,365 | INFO | PRAGMA main.table_info("users")
+2026-07-11 21:09:16,366 | INFO | [raw sql] ()
+2026-07-11 21:09:16,371 | INFO | PRAGMA temp.table_info("users")
+2026-07-11 21:09:16,371 | INFO | [raw sql] ()
+2026-07-11 21:09:16,373 | INFO | 
+CREATE TABLE users (
+	id BIGINT, 
+	name TEXT, 
+	username TEXT, 
+	email TEXT, 
+	address TEXT, 
+	phone TEXT, 
+	website TEXT, 
+	company TEXT
+)
+
+
+2026-07-11 21:09:16,374 | INFO | [no key 0.00059s] ()
+2026-07-11 21:09:16,390 | INFO | INSERT INTO users (id, name, username, email, address, phone, website, company) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+2026-07-11 21:09:16,390 | INFO | [generated in 0.00120s] [(1, 'Leanne Graham', 'Bret', 'Sincere@april.biz', "{'street': 'Kulas Light', 'suite': 'Apt. 556', 'city': 'Gwenborough', 'zipcode': '92998-3874', 'geo': {'lat': '-37.3159', 'lng': '81.1496'}}", '1-770-736-8031 x56442', 'hildegard.org', "{'name': 'Romaguera-Crona', 'catchPhrase': 'Multi-layered client-server neural-net', 'bs': 'harness real-time e-markets'}"), (2, 'Ervin Howell', 'Antonette', 'Shanna@melissa.tv', "{'street': 'Victor Plains', 'suite': 'Suite 879', 'city': 'Wisokyburgh', 'zipcode': '90566-7771', 'geo': {'lat': '-43.9509', 'lng': '-34.4618'}}", '010-692-6593 x09125', 'anastasia.net', "{'name': 'Deckow-Crist', 'catchPhrase': 'Proactive didactic contingency', 'bs': 'synergize scalable supply-chains'}"), (3, 'Clementine Bauch', 'Samantha', 'Nathan@yesenia.net', "{'street': 'Douglas Extension', 'suite': 'Suite 847', 'city': 'McKenziehaven', 'zipcode': '59590-4157', 'geo': {'lat': '-68.6102', 'lng': '-47.0653'}}", '1-463-123-4447', 'ramiro.info', "{'name': 'Romaguera-Jacobson', 'catchPhrase': 'Face to face bifurcated interface', 'bs': 'e-enable strategic applications'}"), (4, 'Patricia Lebsack', 'Karianne', 'Julianne.OConner@kory.org', "{'street': 'Hoeger Mall', 'suite': 'Apt. 692', 'city': 'South Elvis', 'zipcode': '53919-4257', 'geo': {'lat': '29.4572', 'lng': '-164.2990'}}", '493-170-9623 x156', 'kale.biz', "{'name': 'Robel-Corkery', 'catchPhrase': 'Multi-tiered zero tolerance productivity', 'bs': 'transition cutting-edge web services'}"), (5, 'Chelsey Dietrich', 'Kamren', 'Lucio_Hettinger@annie.ca', "{'street': 'Skiles Walks', 'suite': 'Suite 351', 'city': 'Roscoeview', 'zipcode': '33263', 'geo': {'lat': '-31.8129', 'lng': '62.5342'}}", '(254)954-1289', 'demarco.info', "{'name': 'Keebler LLC', 'catchPhrase': 'User-centric fault-tolerant solution', 'bs': 'revolutionize end-to-end systems'}"), (6, 'Mrs. Dennis Schulist', 'Leopoldo_Corkery', 'Karley_Dach@jasper.info', "{'street': 'Norberto Crossing', 'suite': 'Apt. 950', 'city': 'South Christy', 'zipcode': '23505-1337', 'geo': {'lat': '-71.4197', 'lng': '71.7478'}}", '1-477-935-8478 x6430', 'ola.org', "{'name': 'Considine-Lockman', 'catchPhrase': 'Synchronised bottom-line interface', 'bs': 'e-enable innovative applications'}"), (7, 'Kurtis Weissnat', 'Elwyn.Skiles', 'Telly.Hoeger@billy.biz', "{'street': 'Rex Trail', 'suite': 'Suite 280', 'city': 'Howemouth', 'zipcode': '58804-1099', 'geo': {'lat': '24.8918', 'lng': '21.8984'}}", '210.067.6132', 'elvis.io', "{'name': 'Johns Group', 'catchPhrase': 'Configurable multimedia task-force', 'bs': 'generate enterprise e-tailers'}"), (8, 'Nicholas Runolfsdottir V', 'Maxime_Nienow', 'Sherwood@rosamond.me', "{'street': 'Ellsworth Summit', 'suite': 'Suite 729', 'city': 'Aliyaview', 'zipcode': '45169', 'geo': {'lat': '-14.3990', 'lng': '-120.7677'}}", '586.493.6943 x140', 'jacynthe.com', "{'name': 'Abernathy Group', 'catchPhrase': 'Implemented secondary concept', 'bs': 'e-enable extensible e-tailers'}"), (9, 'Glenna Reichert', 'Delphine', 'Chaim_McDermott@dana.io', "{'street': 'Dayna Park', 'suite': 'Suite 449', 'city': 'Bartholomebury', 'zipcode': '76495-3109', 'geo': {'lat': '24.6463', 'lng': '-168.8889'}}", '(775)976-6794 x41206', 'conrad.com', "{'name': 'Yost and Sons', 'catchPhrase': 'Switchable contextually-based project', 'bs': 'aggregate real-time technologies'}"), (10, 'Clementina DuBuque', 'Moriah.Stanton', 'Rey.Padberg@karina.biz', "{'street': 'Kattie Turnpike', 'suite': 'Suite 198', 'city': 'Lebsackbury', 'zipcode': '31428-2261', 'geo': {'lat': '-38.2386', 'lng': '57.2232'}}", '024-648-3804', 'ambrose.net', "{'name': 'Hoeger LLC', 'catchPhrase': 'Centralized empowering task-force', 'bs': 'target end-to-end models'}")]
+2026-07-11 21:09:16,395 | INFO | COMMIT
+2026-07-12 10:49:04,950 - INFO - ETL Pipeline Started
+2026-07-12 10:49:16,150 - ERROR - HTTPSConnectionPool(host='jsonplaceholder.typicode.com', port=443): Max retries exceeded with url: /users (Caused by NameResolutionError("HTTPSConnection(host='jsonplaceholder.typicode.com', port=443): Failed to resolve 'jsonplaceholder.typicode.com' ([Errno 11001] getaddrinfo failed)"))
+Traceback (most recent call last):
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\asus\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 975, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\urllib3\connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\urllib3\connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='jsonplaceholder.typicode.com', port=443): Failed to resolve 'jsonplaceholder.typicode.com' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\urllib3\util\retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='jsonplaceholder.typicode.com', port=443): Max retries exceeded with url: /users (Caused by NameResolutionError("HTTPSConnection(host='jsonplaceholder.typicode.com', port=443): Failed to resolve 'jsonplaceholder.typicode.com' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\New django\enterprise-etl-pipeline\app\main.py", line 32, in <module>
+    main()
+    ~~~~^^
+  File "D:\New django\enterprise-etl-pipeline\app\main.py", line 14, in main
+    data = extractor.extract()
+  File "D:\New django\enterprise-etl-pipeline\app\extract\users.py", line 11, in extract
+    response = requests.get(self.URL)
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\requests\api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\requests\api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\requests\adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='jsonplaceholder.typicode.com', port=443): Max retries exceeded with url: /users (Caused by NameResolutionError("HTTPSConnection(host='jsonplaceholder.typicode.com', port=443): Failed to resolve 'jsonplaceholder.typicode.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-12 10:53:05,997 - INFO - ETL Pipeline Started
+2026-07-12 10:53:07,528 - INFO - BEGIN (implicit)
+2026-07-12 10:53:07,531 - INFO - 
+                    INSERT INTO users
+                    (id, name, username, email, phone, website)
+                    VALUES
+                    (?, ?, ?, ?, ?, ?)
+                    ON CONFLICT (id)
+                    DO UPDATE SET
+                        name = EXCLUDED.name,
+                        username = EXCLUDED.username,
+                        email = EXCLUDED.email,
+                        phone = EXCLUDED.phone,
+                        website = EXCLUDED.website;
+                    
+2026-07-12 10:53:07,532 - INFO - [generated in 0.00057s] (1, 'Leanne Graham', 'Bret', 'Sincere@april.biz', '1-770-736-8031 x56442', 'hildegard.org')
+2026-07-12 10:53:07,538 - INFO - ROLLBACK
+2026-07-12 10:53:07,539 - ERROR - (sqlite3.OperationalError) ON CONFLICT clause does not match any PRIMARY KEY or UNIQUE constraint
+[SQL: 
+                    INSERT INTO users
+                    (id, name, username, email, phone, website)
+                    VALUES
+                    (?, ?, ?, ?, ?, ?)
+                    ON CONFLICT (id)
+                    DO UPDATE SET
+                        name = EXCLUDED.name,
+                        username = EXCLUDED.username,
+                        email = EXCLUDED.email,
+                        phone = EXCLUDED.phone,
+                        website = EXCLUDED.website;
+                    ]
+[parameters: (1, 'Leanne Graham', 'Bret', 'Sincere@april.biz', '1-770-736-8031 x56442', 'hildegard.org')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Traceback (most recent call last):
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: ON CONFLICT clause does not match any PRIMARY KEY or UNIQUE constraint
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\New django\enterprise-etl-pipeline\app\main.py", line 32, in <module>
+    main()
+    ~~~~^^
+  File "D:\New django\enterprise-etl-pipeline\app\main.py", line 23, in main
+    loader.load()
+    ~~~~~~~~~~~^^
+  File "D:\New django\enterprise-etl-pipeline\app\load\load_users.py", line 16, in load
+    conn.execute(
+    ~~~~~~~~~~~~^
+        text("""
+        ^^^^^^^^
+    ...<19 lines>...
+        },
+        ^^
+    )
+    ^
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1421, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1643, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1848, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1988, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2365, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1969, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\New django\enterprise-etl-pipeline\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) ON CONFLICT clause does not match any PRIMARY KEY or UNIQUE constraint
+[SQL: 
+                    INSERT INTO users
+                    (id, name, username, email, phone, website)
+                    VALUES
+                    (?, ?, ?, ?, ?, ?)
+                    ON CONFLICT (id)
+                    DO UPDATE SET
+                        name = EXCLUDED.name,
+                        username = EXCLUDED.username,
+                        email = EXCLUDED.email,
+                        phone = EXCLUDED.phone,
+                        website = EXCLUDED.website;
+                    ]
+[parameters: (1, 'Leanne Graham', 'Bret', 'Sincere@april.biz', '1-770-736-8031 x56442', 'hildegard.org')]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
