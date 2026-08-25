@@ -1,0 +1,20 @@
+[
+  {
+    "id": "cus_001",
+    "name": "Amal C",
+    "email": "AMAL@EXAMPLE.COM",
+    "created": 1755000000
+  },
+  {
+    "id": "cus_002",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "created": 1755003600
+  },
+  {
+    "id": "cus_003",
+    "name": "Sara Ali",
+    "email": null,
+    "created": 1755007200
+  }
+]

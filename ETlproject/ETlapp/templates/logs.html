@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>ETL Logs</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+        }
+
+        nav {
+            background: #202428;
+            padding: 20px 6%;
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .container {
+            width: 88%;
+            margin: 40px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px #ddd;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            padding: 14px;
+            border-bottom: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background: #202428;
+            color: white;
+        }
+
+        .INFO {
+            color: green;
+        }
+
+        .WARNING {
+            color: orange;
+        }
+
+        .ERROR {
+            color: red;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<nav>
+
+    <strong>Enterprise ETL Dashboard</strong>
+
+    <span style="float:right;">
+
+        <a href="/">Home</a>
+        <a href="/logs/">Logs</a>
+
+    </span>
+
+</nav>
+
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>ETL Logs</h1>
+
+        <table>
+
+            <tr>
+                <th>Job</th>
+                <th>Level</th>
+                <th>Message</th>
+                <th>Time</th>
+            </tr>
+
+            {% for log in logs %}
+
+            <tr>
+
+                <td>
+                    {{ log.job.job_name }}
+                </td>
+
+                <td class="{{ log.level }}">
+                    {{ log.level }}
+                </td>
+
+                <td>
+                    {{ log.message }}
+                </td>
+
+                <td>
+                    {{ log.created_at }}
+                </td>
+
+            </tr>
+
+            {% empty %}
+
+            <tr>
+                <td colspan="4">
+                    No logs available.
+                </td>
+            </tr>
+
+            {% endfor %}
+
+        </table>
+
+    </div>
+
+</div>
+
+</body>
+</html>
